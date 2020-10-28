@@ -5,4 +5,4 @@ https://docs.google.com/spreadsheets/d/1cIYAAFBW1QzJEeWo4PmVauSv2OFLxLEUST5QL2DD
 
 ### ERD 설계
 https://www.erdcloud.com/d/xZGywvE5z6iuzEfMj
-![](https://ifh.cc/g/USDqs1.png)
+![](https://ifh.cc/g/6WhzLg.jpg)
