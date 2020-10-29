@@ -1,6 +1,6 @@
 ### ISSUETRACKER #27 👨‍👩‍👧‍👦
 
-#### Ground Rules
+#### Ground Rules ⚽
 - [ground rules](https://github.com/boostcamp-2020/IssueTracker-27/wiki)
 
 #### DOCUMENTS
