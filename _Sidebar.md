@@ -1,4 +1,4 @@
-### ISSUETRACKER #27 
+### ISSUETRACKER #27 👨‍👩‍👧‍👦
 
 #### DOCUMENTS
 - [ERD 설계](https://github.com/boostcamp-2020/IssueTracker-27/wiki/ERD-%EC%84%A4%EA%B3%84)
