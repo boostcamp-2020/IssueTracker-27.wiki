@@ -7,4 +7,6 @@
 
 
 #### Daily Scrum
-- [스크럼](https://github.com/boostcamp-2020/IssueTracker-27/wiki/Scrum-%EA%B8%B0%EB%A1%9D)
+- [10/27](https://github.com/boostcamp-2020/IssueTracker-27/wiki/10-27-Scrum)
+- [10/28](https://github.com/boostcamp-2020/IssueTracker-27/wiki/10-27-Scrum)
+- [10/29](https://github.com/boostcamp-2020/IssueTracker-27/wiki/10-27-Scrum)
