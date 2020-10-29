@@ -58,11 +58,13 @@ fetch를 사용할 경우에 한번 await res.json()을 거쳐야 data를 가져
 ### 어제 한 일
 
 BE
-- 이슈 관련 API 구현, 
+- 이슈 관련 API 구현
+
 FE 
 - 이슈 목록 화면 구현
 - Issues, Issue 컴포넌트 구현
 - useEffect를 활용하여 BE로부터 issues를 조회하도록 구현
+
 Others
 - API 명세서 작성
 - DB 구조 수정 (sequelize)
