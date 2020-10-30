@@ -19,5 +19,5 @@
 
 ### 매주 회고
 
-### 피어세션
+### 피어세션 💻 
 - [Week 1](https://github.com/boostcamp-2020/IssueTracker-27/wiki/2020-10-30-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98)
