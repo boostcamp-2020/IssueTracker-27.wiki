@@ -13,6 +13,7 @@
       <li><a href="https://github.com/boostcamp-2020/IssueTracker-27/wiki/2020-10-27-(%ED%99%94)">10/27</a></li>
       <li><a href="https://github.com/boostcamp-2020/IssueTracker-27/wiki/2020-10-28-(%EC%88%98)">10/28</a></li>
       <li><a href="https://github.com/boostcamp-2020/IssueTracker-27/wiki/2020-10-29-(%EB%AA%A9)">10/29</a></li>
+      <li><a href="https://github.com/boostcamp-2020/IssueTracker-27/wiki/2020-10-30-(%EA%B8%88)">10/30</a></li>
     </ul> 
 </details>
 
