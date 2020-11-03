@@ -17,7 +17,7 @@
     </ul> 
 </details>
 
-### 매주 회고
-
+### 매주 회고 👩‍💻👨‍💻
+- [week 1](https://github.com/boostcamp-2020/IssueTracker-27/wiki/2020-10-30-(%EA%B8%88)-%ED%9A%8C%EA%B3%A0)
 ### 피어세션 💻 
 - [Week 1](https://github.com/boostcamp-2020/IssueTracker-27/wiki/2020-10-30-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98)
