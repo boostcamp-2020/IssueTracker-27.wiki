@@ -20,7 +20,7 @@
   <summary>Week 2</summary>
     <ul>
        <li><a href="https://github.com/boostcamp-2020/IssueTracker-27/wiki/2020-11-02-(%EC%9B%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC">11/02</a></li>
-       <li><a href="https://github.com/boostcamp-2020/IssueTracker-27/wiki/2020-11-03-(%ED%99%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC">11/02</a></li>
+       <li><a href="https://github.com/boostcamp-2020/IssueTracker-27/wiki/2020-11-03-(%ED%99%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC">11/03</a></li>
     </ul>
 </details>
 
