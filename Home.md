@@ -1,4 +1,6 @@
 # Issue Tracker Team #27
+# Tracker Hunter 
+<img src='https://user-images.githubusercontent.com/38036598/98691390-552b0b80-23b1-11eb-962c-a3ff0cbc6bd5.png' alt='Tracker Hunter logo' width='200'></img>
 
 # 팀원
 | 아이디       | 이름          |
