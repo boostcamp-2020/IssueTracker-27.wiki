@@ -32,7 +32,6 @@
        <li><a href="https://github.com/boostcamp-2020/IssueTracker-27/wiki/2020-11-09-(%EC%9B%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC">11/09</a></li>
        <li><a href="https://github.com/boostcamp-2020/IssueTracker-27/wiki/2020-11-10-(%ED%99%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC">11/10</a></li>
        <li><a href="https://github.com/boostcamp-2020/IssueTracker-27/wiki/2020-11-11-(%EC%88%98)-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC">11/11</a></li>
-
     </ul>
 </details>
 
