@@ -43,4 +43,3 @@
 ### 피어세션 💻 
 - [Week 1](https://github.com/boostcamp-2020/IssueTracker-27/wiki/2020-10-30-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98)
 - [Week 2](https://github.com/boostcamp-2020/IssueTracker-27/wiki/2020-11-06-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98)
-- [Week 3 - 32](https://github.com/boostcamp-2020/IssueTracker-27/wiki/3주차-피어세션)
